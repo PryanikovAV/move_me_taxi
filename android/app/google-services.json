@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "810175940591",
+    "project_id": "moveme-taxi",
+    "storage_bucket": "moveme-taxi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810175940591:android:c5a0759388a0a382ae581a",
+        "android_client_info": {
+          "package_name": "com.example.move_me"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeEVfEQDJSunUhSwZMBz8aLF5W9AUFxB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
